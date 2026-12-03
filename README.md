@@ -2,7 +2,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/profile-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="./assets/profile-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img src="./assets/profile-light.svg" width="985" alt="Matheus Ollia's terminal-style profile, with an ASCII portrait. Software Engineer | Full Stack Dev at Grupo Maya. A text version and contact links follow.">
+  <img src="./assets/profile-light.svg" width="550" alt="Matheus Ollia's terminal-style profile. Software Engineer | Full Stack Dev at Grupo Maya. A text version and contact links follow.">
 </picture>
 
 <details>
