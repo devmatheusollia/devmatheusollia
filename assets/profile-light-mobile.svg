@@ -2,94 +2,94 @@
 <title id="title">Matheus Ollia — terminal profile and GitHub stats</title>
 <rect width="100%" height="100%" rx="7" fill="#0D1117" stroke="#30363d"/>
 <g font-family="Consolas, Liberation Mono, monospace">
-<text x="16.32" y="13.80" text-anchor="start" fill="#79dba4" font-size="11.75" font-weight="700">matheus@ollia:~$ profile</text>
-<text x="16.32" y="28.69" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="28.69" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">OS:</text>
-<text x="396.48" y="28.69" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Linux, Windows, Windows Server</text>
-<text x="58.18" y="28.69" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">................</text>
-<text x="16.32" y="43.58" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="43.58" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Uptime:</text>
-<text x="396.48" y="43.58" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">25 years, 1 month, 27 days</text>
-<text x="86.38" y="43.58" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">................</text>
-<text x="16.32" y="58.48" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="58.48" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Host:</text>
-<text x="396.48" y="58.48" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Grupo Maya</text>
-<text x="72.28" y="58.48" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">..................................</text>
-<text x="16.32" y="73.37" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="73.37" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Role:</text>
-<text x="396.48" y="73.37" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Software Engineer | Full Stack Dev</text>
-<text x="76.24" y="73.37" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="16.32" y="88.26" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="88.26" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Location:</text>
-<text x="396.48" y="88.26" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">São Paulo, Brazil</text>
-<text x="100.48" y="88.26" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.......................</text>
-<text x="16.32" y="103.16" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="103.16" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Editor:</text>
-<text x="396.48" y="103.16" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">VS Code</text>
-<text x="86.38" y="103.16" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">...................................</text>
-<text x="16.32" y="128.03" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="128.03" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Languages.Code:</text>
-<text x="396.48" y="128.03" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">PHP, TypeScript, Python</text>
-<text x="142.78" y="128.03" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">...........</text>
-<text x="16.32" y="142.92" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="142.92" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Framework:</text>
-<text x="396.48" y="142.92" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Laravel, Next.js</text>
-<text x="107.53" y="142.92" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.......................</text>
-<text x="16.32" y="157.82" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="157.82" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Runtime:</text>
-<text x="396.48" y="157.82" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Node.js</text>
-<text x="93.43" y="157.82" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">..................................</text>
-<text x="16.32" y="172.71" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="172.71" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Data Client:</text>
-<text x="396.48" y="172.71" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">DBeaver, pgAdmin</text>
-<text x="121.63" y="172.71" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.....................</text>
-<text x="16.32" y="187.60" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="187.60" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Cloud:</text>
-<text x="396.48" y="187.60" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">AWS Lightsail, Supabase</text>
-<text x="79.33" y="187.60" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">....................</text>
-<text x="16.32" y="202.50" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="202.50" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Spoken:</text>
-<text x="396.48" y="217.39" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Portuguese (native), English (B1),</text>
-<text x="396.48" y="232.28" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Spanish (B1)</text>
-<text x="16.32" y="257.16" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="257.16" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Hobbies:</text>
-<text x="396.48" y="257.16" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Counter-Strike, traveling</text>
-<text x="93.43" y="257.16" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">................</text>
-<text x="16.32" y="272.06" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="272.06" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Football:</text>
-<text x="396.48" y="286.95" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">Watching São Paulo Futebol Clube</text>
-<text x="16.32" y="311.52" text-anchor="start" fill="#79dba4" font-size="11.75" font-weight="700">$ profile --contact</text>
-<text x="16.32" y="326.42" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="326.42" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Email:</text>
-<text x="396.48" y="326.42" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">matheus@matheusollia.com</text>
-<text x="79.33" y="326.42" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">...................</text>
-<text x="16.32" y="341.31" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="341.31" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">LinkedIn:</text>
-<text x="396.48" y="341.31" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">linkedin.com/in/matheusollia</text>
-<text x="100.48" y="341.31" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">............</text>
-<text x="16.32" y="365.88" text-anchor="start" fill="#79dba4" font-size="11.75" font-weight="700">$ gh stats</text>
-<text x="16.32" y="380.78" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="380.78" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Repositories:</text>
-<text x="396.48" y="380.78" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">20 (1 public, 19 private)</text>
-<text x="128.68" y="380.78" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">...........</text>
-<text x="16.32" y="395.67" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="395.67" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Stars received:</text>
-<text x="396.48" y="395.67" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">7</text>
-<text x="142.78" y="395.67" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.................................</text>
-<text x="16.32" y="410.57" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="410.57" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Contributions:</text>
-<text x="396.48" y="410.57" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">166</text>
-<text x="135.73" y="410.57" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">................................</text>
-<text x="16.32" y="425.47" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="425.47" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Commits:</text>
-<text x="396.48" y="425.47" text-anchor="end" fill="#a5d6ff" font-size="11.75" font-weight="400">120</text>
-<text x="93.43" y="425.47" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">......................................</text>
-<text x="16.32" y="440.36" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="440.36" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Lines added:</text>
-<text x="396.48" y="440.36" text-anchor="end" fill="#3fb950" font-size="11.75" font-weight="400">+196,088</text>
-<text x="121.63" y="440.36" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.............................</text>
-<text x="16.32" y="455.25" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.</text>
-<text x="29.98" y="455.25" text-anchor="start" fill="#ffa657" font-size="11.75" font-weight="400">Lines removed:</text>
-<text x="396.48" y="455.25" text-anchor="end" fill="#ff7b72" font-size="11.75" font-weight="400">−9,823</text>
-<text x="135.73" y="455.25" text-anchor="start" fill="#616e7f" font-size="11.75" font-weight="400">.............................</text>
+<text x="16.32" y="13.80" text-anchor="start" fill="#79dba4" font-size="12.02" font-weight="700">matheus@ollia:~$ profile</text>
+<text x="16.32" y="28.69" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="28.69" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">OS:</text>
+<text x="396.48" y="28.69" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Linux, Windows, Windows Server</text>
+<text x="58.83" y="28.69" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...............</text>
+<text x="16.32" y="43.58" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="43.58" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Uptime:</text>
+<text x="396.48" y="43.58" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">25 years, 1 month, 27 days</text>
+<text x="87.68" y="43.58" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...............</text>
+<text x="16.32" y="58.48" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="58.48" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Host:</text>
+<text x="396.48" y="58.48" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Grupo Maya</text>
+<text x="73.25" y="58.48" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.................................</text>
+<text x="16.32" y="73.37" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="73.37" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Role:</text>
+<text x="396.48" y="73.37" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Software Engineer | Full Stack Dev</text>
+<text x="76.24" y="73.37" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="16.32" y="88.26" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="88.26" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Location:</text>
+<text x="396.48" y="88.26" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">São Paulo, Brazil</text>
+<text x="102.10" y="88.26" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">......................</text>
+<text x="16.32" y="103.16" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="103.16" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Editor:</text>
+<text x="396.48" y="103.16" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">VS Code</text>
+<text x="87.68" y="103.16" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">..................................</text>
+<text x="16.32" y="128.03" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="128.03" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Languages.Code:</text>
+<text x="396.48" y="128.03" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">PHP, TypeScript, Python</text>
+<text x="145.37" y="128.03" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">..........</text>
+<text x="16.32" y="142.92" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="142.92" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Framework:</text>
+<text x="396.48" y="142.92" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Laravel, Next.js</text>
+<text x="109.31" y="142.92" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">......................</text>
+<text x="16.32" y="157.82" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="157.82" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Runtime:</text>
+<text x="396.48" y="157.82" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Node.js</text>
+<text x="94.89" y="157.82" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.................................</text>
+<text x="16.32" y="172.71" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="172.71" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Data Client:</text>
+<text x="396.48" y="172.71" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">DBeaver, pgAdmin</text>
+<text x="123.74" y="172.71" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">....................</text>
+<text x="16.32" y="187.60" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="187.60" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Cloud:</text>
+<text x="396.48" y="187.60" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">AWS Lightsail, Supabase</text>
+<text x="80.46" y="187.60" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...................</text>
+<text x="16.32" y="202.50" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="202.50" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Spoken:</text>
+<text x="396.48" y="217.39" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Portuguese (native), English (B1),</text>
+<text x="396.48" y="232.28" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Spanish (B1)</text>
+<text x="16.32" y="257.16" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="257.16" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Hobbies:</text>
+<text x="396.48" y="257.16" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Counter-Strike, traveling</text>
+<text x="94.89" y="257.16" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...............</text>
+<text x="16.32" y="272.06" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="272.06" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Football:</text>
+<text x="396.48" y="286.95" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">Watching São Paulo Futebol Clube</text>
+<text x="16.32" y="311.52" text-anchor="start" fill="#79dba4" font-size="12.02" font-weight="700">$ profile --contact</text>
+<text x="16.32" y="326.42" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="326.42" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Email:</text>
+<text x="396.48" y="326.42" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">matheus@matheusollia.com</text>
+<text x="80.46" y="326.42" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">..................</text>
+<text x="16.32" y="341.31" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="341.31" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">LinkedIn:</text>
+<text x="396.48" y="341.31" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">linkedin.com/in/matheusollia</text>
+<text x="102.10" y="341.31" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...........</text>
+<text x="16.32" y="365.88" text-anchor="start" fill="#79dba4" font-size="12.02" font-weight="700">$ gh stats</text>
+<text x="16.32" y="380.78" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="380.78" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Repositories:</text>
+<text x="396.48" y="380.78" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">20 (1 public, 19 private)</text>
+<text x="130.95" y="380.78" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">..........</text>
+<text x="16.32" y="395.67" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="395.67" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Stars received:</text>
+<text x="396.48" y="395.67" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">7</text>
+<text x="145.37" y="395.67" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">................................</text>
+<text x="16.32" y="410.57" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="410.57" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Contributions:</text>
+<text x="396.48" y="410.57" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">166</text>
+<text x="138.16" y="410.57" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">...............................</text>
+<text x="16.32" y="425.47" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="425.47" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Commits:</text>
+<text x="396.48" y="425.47" text-anchor="end" fill="#a5d6ff" font-size="12.02" font-weight="400">120</text>
+<text x="94.89" y="425.47" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.....................................</text>
+<text x="16.32" y="440.36" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="440.36" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Lines added:</text>
+<text x="396.48" y="440.36" text-anchor="end" fill="#3fb950" font-size="12.02" font-weight="400">+196,088</text>
+<text x="123.74" y="440.36" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">............................</text>
+<text x="16.32" y="455.25" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">.</text>
+<text x="29.98" y="455.25" text-anchor="start" fill="#ffa657" font-size="12.02" font-weight="400">Lines removed:</text>
+<text x="396.48" y="455.25" text-anchor="end" fill="#ff7b72" font-size="12.02" font-weight="400">−9,823</text>
+<text x="138.16" y="455.25" text-anchor="start" fill="#616e7f" font-size="12.02" font-weight="400">............................</text>
 </g></svg>
