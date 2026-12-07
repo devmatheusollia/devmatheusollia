@@ -21,14 +21,14 @@ I speak Portuguese (native), English (B1) and Spanish (B1). Outside of work, I p
 | --- | ---: |
 | Owned repositories | 20 (1 public, 19 private) |
 | Stars currently received | 8 |
-| Lifetime profile contributions | 172 |
-| Authored and co-authored commits | 129 |
-| Lines added | +201,102 |
-| Lines removed | −17,552 |
+| Lifetime profile contributions | 191 |
+| Authored and co-authored commits | 134 |
+| Lines added | +202,828 |
+| Lines removed | −17,855 |
 
-Updated on December 4, 2026. Stars are the current sum across my repositories. My GitHub contribution calendar records 98 in 2025, 74 in 2026.
+Updated on December 7, 2026. Stars are the current sum across my repositories. My GitHub contribution calendar records 98 in 2025, 93 in 2026.
 
-Across all branches of accessible repositories, I authored 128 commits and co-authored 1. Each commit counts once by SHA. Line totals include text changes and the full diff of co-authored commits. Binary files and merge diffs are excluded.
+Across all branches of accessible repositories, I authored 133 commits and co-authored 1. Each commit counts once by SHA. Line totals include text changes and the full diff of co-authored commits. Binary files and merge diffs are excluded.
 <!-- profile-stats:end -->
 
 </details>
