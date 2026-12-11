@@ -26,7 +26,7 @@ I speak Portuguese (native), English (B1) and Spanish (B1). Outside of work, I p
 | Lines added | +205,545 |
 | Lines removed | −18,877 |
 
-Updated on December 10, 2026. Stars are the current sum across my repositories. My GitHub contribution calendar records 98 in 2025, 114 in 2026.
+Updated on December 11, 2026. Stars are the current sum across my repositories. My GitHub contribution calendar records 98 in 2025, 114 in 2026.
 
 Across all branches of accessible repositories, I authored 147 commits and co-authored 1. Each commit counts once by SHA. Line totals include text changes and the full diff of co-authored commits. Binary files and merge diffs are excluded.
 <!-- profile-stats:end -->
